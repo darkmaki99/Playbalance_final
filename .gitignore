@@ -1,0 +1,6 @@
+# Mot de passe de la base : ne jamais envoyer sur GitHub
+inc/config.php
+
+# Fichiers système
+.DS_Store
+Thumbs.db
